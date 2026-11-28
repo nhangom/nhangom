@@ -13,14 +13,14 @@
 
 <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&weight=500&size=27&center=true&vCenter=true&width=600&height=65&duration=3500&pause=1000&color=38BDF8&lines=Hi+There!+%F0%9F%91%8B;I'm+nhangom!;Welcome+to+my+GitHub+Profile!" />
 
-<h3>Software Developer | Building Web Apps &amp; Automation Tools</h3>
+<h3>Student | Web &amp; Tools Developer</h3>
 
 <p>
   <img src="https://img.icons8.com/color/48/vietnam-circular.png" width="25" alt="Vietnam Flag"/>
   <br/>
-  <b>Based in Vietnam 🇻🇳</b>
+  <b>Việt Nam 🇻🇳</b>
   <br/>
-  <sub>Crafting Clean Web Apps, Browser Extensions &amp; Tools</sub>
+  <sub>TK5 - THPT Chuyên Hà Tĩnh</sub>
 </p>
 
 [![GitHub](https://img.shields.io/badge/GitHub-nhangom-101828?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nhangom)
@@ -37,26 +37,11 @@
 
 ```typescript
 const nhangom = {
-  username: "nhangom",
-  location: "Vietnam 🇻🇳",
-
-  role: "Software Developer & Tool Builder",
-
-  focus: [
-    "Web Applications",
-    "Browser Extensions (Manifest V3)",
-    "Automation & Productivity Tools",
-  ],
-
-  mindset: [
-    "Stay curious and keep learning",
-    "Turn everyday friction into clean, practical tools",
-    "Ship reliable code with smooth user experience",
-  ],
-
-  openTo: ["Collaboration", "Open-source projects", "Interesting ideas"],
-
-  motto: "Build useful things, one clean commit at a time.",
+  name: "nhangom",
+  location: "Việt Nam 🇻🇳",
+  school: "TK5 - THPT Chuyên Hà Tĩnh",
+  interests: ["Coding", "Web Apps", "Automation Tools"],
+  motto: "Keep learning, keep building.",
 };
 ```
 
@@ -101,18 +86,6 @@ The languages, frameworks, and tools I use to build and ship projects.
   <img src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white" alt="npm" />
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
 </p>
-
----
-
-<!-- ==================== FEATURED PROJECT ==================== -->
-
-## 🚀 Featured Project
-
-<div align="center">
-  <a href="https://github.com/nhangom/tiktok-cleaner">
-    <img alt="tiktok-cleaner" src="https://github-stats-extended.vercel.app/api/pin/?username=nhangom&repo=tiktok-cleaner&hide_border=true&bg_color=101828&title_color=38BDF8&text_color=CBD5E1&icon_color=14B8A6" />
-  </a>
-</div>
 
 ---
 
