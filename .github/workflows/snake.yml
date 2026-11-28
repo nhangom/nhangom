@@ -21,8 +21,8 @@ jobs:
         with:
           github_user_name: nhangom
           outputs: |
-            dist/github-snake.svg?palette=github
-            dist/github-snake-dark.svg?palette=github-dark
+            dist/github-snake.svg?color_snake=#F472B6&color_dots=#EFF6FF,#BAE6FD,#7DD3FC,#38BDF8,#0284C7
+            dist/github-snake-dark.svg?color_snake=#F9A8D4&color_dots=#161B22,#1E3A5F,#0E7490,#38BDF8,#7DD3FC
 
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0

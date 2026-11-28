@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 28" width="800" height="28" role="presentation">
+  <defs>
+    <linearGradient id="lineL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="55%" stop-color="#38BDF8" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#F9A8D4" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="lineR" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F9A8D4" stop-opacity="0.9"/>
+      <stop offset="45%" stop-color="#38BDF8" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .spL { animation: sp 2.4s ease-in-out infinite; transform-origin: 372px 14px; }
+      .spR { animation: sp 2.4s ease-in-out 0.8s infinite; transform-origin: 428px 14px; }
+      .ht  { animation: hb 2.6s ease-in-out infinite; transform-origin: 400px 14px; }
+      @keyframes sp {
+        0%, 100% { opacity: 0.45; transform: scale(0.82); }
+        50% { opacity: 1; transform: scale(1.15); }
+      }
+      @keyframes hb {
+        0%, 100% { transform: scale(0.95); opacity: 0.85; }
+        50% { transform: scale(1.12); opacity: 1; }
+      }
+    </style>
+  </defs>
+  <rect x="20" y="13" width="330" height="2" rx="1" fill="url(#lineL)"/>
+  <rect x="450" y="13" width="330" height="2" rx="1" fill="url(#lineR)"/>
+  <path class="spL" d="M 372 7 L 373.8 12.2 L 379 14 L 373.8 15.8 L 372 21 L 370.2 15.8 L 365 14 L 370.2 12.2 Z" fill="#7DD3FC"/>
+  <path class="ht" d="M 400 11.2 C 400 7.6 394 7.6 394 11.4 C 394 15.2 400 19 400 19 C 400 19 406 15.2 406 11.4 C 406 7.6 400 7.6 400 11.2 Z" fill="#F9A8D4"/>
+  <path class="spR" d="M 428 7 L 429.8 12.2 L 435 14 L 429.8 15.8 L 428 21 L 426.2 15.8 L 421 14 L 426.2 12.2 Z" fill="#7DD3FC"/>
+</svg>
